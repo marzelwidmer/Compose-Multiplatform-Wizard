@@ -205,13 +205,25 @@ val KotlinxCoroutinesCore = Dependency(
 
 val MokoMvvm = Dependency(
     title = "Moko MVVM",
-    description = "IceRock - Model-View-ViewModel architecture components for mobile (android & ios) Kotlin Multiplatform development",
+    description = "IceRock - Model-View-ViewModel architecture components for mobile (android & ios) Kotlin Multiplatform development.",
     url = "https://github.com/icerockdev/moko-mvvm",
     group = "dev.icerock.moko",
     id = "mvvm-compose",
     version = "0.16.1",
     catalogVersionName = "moko-mvvm",
     catalogName = "moko-mvvm",
+    platforms = AllPlatforms
+)
+
+val MokoResources = Dependency(
+    title = "Moko Resources",
+    description = "This is a Kotlin MultiPlatform library (and Gradle plugin) that provides access to the resources on macOS, iOS, Android the JVM and JS/Browser with the support of the default system localization.",
+    url = "https://github.com/icerockdev/moko-resources",
+    group = "dev.icerock.moko",
+    id = "moko-resources",
+    version = "0.23.0",
+    catalogVersionName = "moko-resources",
+    catalogName = "moko-resources",
     platforms = AllPlatforms
 )
 
